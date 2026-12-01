@@ -2004,6 +2004,21 @@
       },
       "buckets": [],
       "by_category": {}
+    },
+    {
+      "date_range": "24 Nov 2026 \u2013 30 Nov 2026",
+      "generated_at": "2026-12-01",
+      "total": 60,
+      "weekly_total": 1378,
+      "star_counts": {
+        "1": 31,
+        "2": 3,
+        "3": 26,
+        "4": 60,
+        "5": 1258
+      },
+      "buckets": [],
+      "by_category": {}
     }
   ]
 }
