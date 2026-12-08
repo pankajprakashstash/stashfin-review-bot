@@ -2079,6 +2079,21 @@
       },
       "buckets": [],
       "by_category": {}
+    },
+    {
+      "date_range": "01 Dec 2026 \u2013 07 Dec 2026",
+      "generated_at": "2026-12-08",
+      "total": 46,
+      "weekly_total": 1948,
+      "star_counts": {
+        "1": 42,
+        "2": 2,
+        "3": 2,
+        "4": 17,
+        "5": 1885
+      },
+      "buckets": [],
+      "by_category": {}
     }
   ]
 }
