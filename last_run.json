@@ -1,14 +1,14 @@
 {
-  "date_range": "10 Dec 2026 \u2013 16 Dec 2026",
-  "generated_at": "2026-12-17",
-  "total": 29,
-  "weekly_total": 591,
+  "date_range": "11 Dec 2026 \u2013 17 Dec 2026",
+  "generated_at": "2026-12-18",
+  "total": 28,
+  "weekly_total": 122,
   "star_counts": {
-    "1": 25,
-    "2": 4,
-    "3": 0,
-    "4": 61,
-    "5": 501
+    "1": 24,
+    "2": 3,
+    "3": 1,
+    "4": 19,
+    "5": 75
   },
   "buckets": [],
   "by_category": {}
